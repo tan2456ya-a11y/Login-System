@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="shell">
+        <section class="visual">
+            <div class="logo">NOVA<span>.</span></div>
+            <div>
+                <p class="tag">YOUR SPACE. YOUR PACE.</p>
+                <h1>Welcome to a<br><em>better workflow.</em></h1>
+                <p class="sub">A simple, secure-style sign in experience for your everyday work.</p>
+            </div><small>© 2026 Nova Workspace</small>
+        </section>
+        <section class="panel">
+            <div class="form-wrap">
+                <div class="mobile-logo">NOVA<span>.</span></div>
+                <p class="tag">MEMBER ACCESS</p>
+                <h2>Sign in</h2>
+                <p class="muted">Enter your details to access your account.</p>
+                <form id="loginForm" novalidate><label for="email">Email address</label><input id="email" type="email"
+                        placeholder="you@example.com" autocomplete="username"><small class="error"
+                        id="emailError"></small><label for="password">Password</label>
+                    <div class="password-box"><input id="password" type="password" placeholder="Enter your password"
+                            autocomplete="current-password"><button type="button" id="togglePassword"
+                            aria-label="Show password">Show</button></div><small class="error"
+                        id="passwordError"></small>
+                    <div class="strength">
+                        <div class="strength-track"><span id="strengthBar"></span></div><small
+                            id="strengthText">Password strength</small>
+                    </div>
+                    <div class="options"><label class="remember"><input type="checkbox" id="remember"> Keep me signed
+                            in</label><a href="#" id="forgot">Forgot password?</a></div><button class="submit"
+                        type="submit">Sign in <span>→</span></button>
+                    <p id="message" aria-live="polite"></p>
+                </form>
+                <p class="fine">Demo project: credentials are checked in your browser only. Do not use a real password.
+                </p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
